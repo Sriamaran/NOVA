@@ -6,10 +6,20 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "postinstall": "prisma generate"
   },
   "dependencies": {
+    "@google/genai": "^2.18.0",
+    "@prisma/client": "^6.19.3",
+    "lucide-react": "^1.33.0",
+    "mammoth": "^1.12.1",
     "next": "16.3.2",
+    "next-auth": "^4.24.15",
+    "pdf-parse": "^1.1.1",
+    "pdf2json": "^4.0.3",
+    "pusher": "^5.3.4",
+    "pusher-js": "^8.6.0",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
@@ -20,6 +30,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.3.2",
+    "prisma": "^6.19.3",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
